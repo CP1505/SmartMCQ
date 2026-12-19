@@ -1,0 +1,12 @@
+SmartMCQ/
+├── settings.gradle
+├── build.gradle
+├── gradle.properties
+├── app/
+│   ├── build.gradle
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       └── java/com/smartmcq/app/
+│           └── MainActivity.java
+└── .github/workflows/
+    └── build-apk.yml
